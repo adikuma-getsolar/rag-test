@@ -1,0 +1,7 @@
+streamlit
+requests
+sqlalchemy
+pg8000
+python-dotenv
+pandas
+psycopg2-binary 
